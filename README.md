@@ -6,7 +6,7 @@
 
 68,847 English words, each with a value from 0 to 0.75. The value answers 1 question: how much does the word point to God as the source?
 
-**[Search the words: sem.braylo.si](https://sem.braylo.si)**
+**[Search the words: ppl.braylo.si/words](https://ppl.braylo.si/words)**
 
 | Value | Meaning | Examples |
 |---|---|---|
