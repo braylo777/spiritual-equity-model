@@ -1,5 +1,7 @@
 # Spiritual Equity Model: word library
 
+> **This project moved into PPL: [ppl-engine/words](https://github.com/braylo777/ppl-engine/tree/main/words).** New work happens there. This copy stays for the record.
+
 **UNTESTED: no person has checked these values yet. AI gave them. They describe words, never a person.**
 
 68,847 English words, each with a value from 0 to 0.75. The value answers 1 question: how much does the word point to God as the source?
